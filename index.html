@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leonardo & Laura 💍</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(135deg, #f8f6f2, #eae6df);
+  text-align: center;
+  color: #333;
+}
+
+header {
+  background: url('https://images.unsplash.com/photo-1520857014576-2c4f4c972b57') center/cover;
+  color: white;
+  padding: 100px 20px;
+}
+
+h1 { font-size: 42px; }
+
+section { padding: 40px 20px; }
+
+.card {
+  background: white;
+  padding: 25px;
+  margin: 20px auto;
+  border-radius: 15px;
+  max-width: 420px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+button, a {
+  display: block;
+  padding: 15px;
+  border-radius: 10px;
+  background: #c5a46d;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+#contador { font-size: 20px; margin-top: 10px; }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Leonardo & Laura 💍</h1>
+  <p>Estamos contando os dias para o nosso grande momento</p>
+  <div id="contador"></div>
+</header>
+
+<section>
+
+<div class="card">
+  <h2>Nossa História ❤️</h2>
+  <p>
+    Nosso amor começou de forma simples, mas verdadeira...  
+    Hoje temos a certeza de que queremos viver uma vida inteira juntos 💖
+  </p>
+</div>
+
+<div class="card">
+  <h2>Local 📍</h2>
+  <p><strong>Canto da Mata</strong></p>
+  <p>Av. Dr. Martin Luther King, 1861<br>
+  Cidade São Francisco - Osasco/SP</p>
+
+  <a href="https://www.google.com/maps?q=Av.+Dr.+Martin+Luther+King,+1861,+Osasco"
+     target="_blank">
+     Ver no mapa 📍
+  </a>
+</div>
+
+<div class="card">
+  <h2>Confirme sua presença</h2>
+  <input type="text" placeholder="Seu nome">
+  <button onclick="confirmar()">Confirmar Presença</button>
+</div>
+
+<div class="card">
+  <h2>Lista de Presentes 🎁</h2>
+
+  <p>Se quiser nos presentear:</p>
+
+  <button onclick="pix()">💰 Enviar via Pix</button>
+
+  <a href="https://www.zara.com/br/" target="_blank">👔 Roupas para os noivos</a>
+
+  <a href="https://www.amazon.com.br/s?k=utensilios+cozinha" target="_blank">
+    🍳 Itens de cozinha
+  </a>
+
+  <a href="https://www.magazineluiza.com.br/moveis/" target="_blank">
+    🏠 Itens para casa
+  </a>
+
+  <a href="https://www.decolar.com/" target="_blank">
+    ✈️ Contribuir para lua de mel
+  </a>
+
+</div>
+
+</section>
+
+<script>
+let dataCasamento = new Date("2026-06-17");
+
+setInterval(() => {
+  let hoje = new Date();
+  let diff = dataCasamento - hoje;
+
+  let dias = Math.floor(diff / (1000 * 60 * 60 * 24));
+  document.getElementById("contador").innerText =
+    dias + " dias para o grande dia 💍";
+}, 1000);
+
+function confirmar() {
+  alert("Presença confirmada! 💖");
+}
+
+function pix() {
+  alert("Chave Pix: seuemail@email.com");
+}
+</script>
+
+</body>
+</html>
